@@ -1,6 +1,6 @@
 # Proyek Tengah Semester PBP-C04
-Nama Website: (Masih belum ditentukan)
-Aplikasi Heroku: pbp-c04.herokuapp.com/
+- Nama Website: (Masih belum ditentukan)
+- Aplikasi Heroku: pbp-c04.herokuapp.com/
 
 ## Tentang Website
 platform X adalah website untuk menggalang dana dan berdonasi secara online dan transparan. platform x menyediakan wadah bagi individu maupun organisasi yang ingin :
