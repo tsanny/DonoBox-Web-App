@@ -19,8 +19,8 @@ Dengan adanya website X, pengguna dapat berdonasi atau bersedekah sebagai bentuk
 - Notifikasi
 
 ## Roles
-Donatur
-Pengaju donasi
+- Donatur
+- Pengaju donasi
 
 ## Target audience dan user
 Seseorang atau sekelompok orang yang membutuhkan dana untuk suatu tujuan sosial, pribadi, dan lainnya.
