@@ -24,3 +24,4 @@ DonoBox aims to be a place and means for people who want to donate or raise fund
 
 ## Competitor / Benchmarked to what website?
 The benchmark of this website is the fundraising website kitabisa.com.
+
